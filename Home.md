@@ -10,7 +10,9 @@ Description: A small sandbox game written in Java.
 * Player collision detection to prevent falling through the world and other basic physics things (Gravity!)
 
 **Technologies Used**
-* Slick, a 2D graphics library for java ([Github Repo](https://github.com/ariejan/slick2d))
+* Slick, a 2D graphics library for Java ([Github Repo](https://github.com/ariejan/slick2d))
+* Gimp, a free open source image editor. I used this to create all of the graphics for the game ([Gimp Homepage](https://www.gimp.org/))
+* Eclipse, free Java IDE ([Eclipse Homepage](https://eclipse.org/))
 
 **Screenshots**
 
