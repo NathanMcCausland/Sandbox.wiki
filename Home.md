@@ -19,6 +19,9 @@
 * **Eclipse**, free Java IDE ([Eclipse Homepage](https://eclipse.org/))
 
 ## **Screenshots**
-
+<img src= "https://github.com/NaphidMc/Sandbox/blob/master/screenshots/menu.png" width="250"> 
+<img src= "https://github.com/NaphidMc/Sandbox/blob/master/screenshots/inventory.png" width="250"> 
+<img src= "https://github.com/NaphidMc/Sandbox/blob/master/screenshots/screenshot1.png" width="250">                             
+<img src= "https://github.com/NaphidMc/Sandbox/blob/master/screenshots/screenshot2.png" width="250">
 
 
