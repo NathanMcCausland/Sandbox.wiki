@@ -9,6 +9,9 @@ Description: A small sandbox game written in Java.
 * Basic procedural terrain generation (Trees, hills, block types that appear change with depth)
 * Player collision detection to prevent falling through the world and other basic physics things (Gravity!)
 
+**Technologies Used**
+* Slick, a 2D graphics library for java ([Github Repo](https://github.com/ariejan/slick2d))
+
 **Screenshots**
 
 
