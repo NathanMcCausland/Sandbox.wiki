@@ -1,4 +1,4 @@
-**Description:** A small sandbox game written in Java.
+**Description:** A small sandbox game written in Java. Disclaimer: this game was made purely as an exercise in learning and is not super entertaining.
 
 ## **Technologies Used**
 * **Slick**, a 2D graphics library for Java ([Github Repo](https://github.com/ariejan/slick2d))
