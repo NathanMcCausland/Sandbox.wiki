@@ -13,6 +13,7 @@
 * **Creating UI Elements By Hand**: Slick surprisingly didn't provide a simple way to create UI elements such as buttons.
                                     So, buttons were textured squares or rectangles that checked if the mouse was inside
                                     of them when the left mouse button was pressed. In addition, inventory slots also had to be programmed to be responsive (change color on mouse hover for example) and functional.
+* **Physics**: Ensuring physics calculations were fast yet also accurate was key. Because all entities were upright (no rotation) squares, no math intensive calculations had to be made. The only real issue was when frame rate was too low, physics calculations became more spaced out sometimes allowing the player to fall through blocks. The solution was to take into account the time elapsed since the last frame. 
 
 ## **Key Features**
 * A basic **lighting system** custom written for this game
