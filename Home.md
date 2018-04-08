@@ -4,7 +4,7 @@
 * **Slick**, a 2D graphics library for Java ([Github Repo](https://github.com/ariejan/slick2d))
 * **Gimp**, a free open source image editor. I used this to create all of the graphics for the game ([Gimp Homepage](https://www.gimp.org/))
 * **Eclipse**, a free Java IDE ([Eclipse Homepage](https://eclipse.org/))
-* **Java** (Of course!), [Java Home](https://java.com/en/)
+* **Java** (Of course!) [Java Home](https://java.com/en/)
 
 ## **Challenges**
 * **Learning the basics of Git**: Having never used version control before, learning how to use git was difficult at 
